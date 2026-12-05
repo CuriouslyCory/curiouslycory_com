@@ -49,7 +49,37 @@ async function getDefaultUser(): Promise<string> {
 
 // --- Project seed data — add more entries to this array as needed ---
 
+// Ordered by `order`. The first four published projects form the homepage
+// "Featured Missions" grid (projects.getShowcase), so keep `featured` in sync.
 const projectSeeds = [
+  {
+    title: "CareerCraft.studio",
+    description:
+      "AI assisted resume and cover letter crafting for those trying to navigate the modern job market.",
+    longDescription: null,
+    image: "careercraft.png",
+    tags: [
+      "React",
+      "Typescript",
+      "Gemini",
+      "AI",
+      "LLM",
+      "Resume",
+      "Cover Letter",
+      "Job Hunt",
+      "Career",
+      "Agentic AI",
+      "Next.js",
+    ],
+    url: "https://careercraft.studio",
+    // Source repo is private; link the GitHub profile instead
+    githubUrl: "https://github.com/CuriouslyCory",
+    category: "ai",
+    featured: true,
+    published: true,
+    order: 0,
+    publishedAt: new Date("2025-07-04T19:36:18.666Z"),
+  },
   {
     title: "Infinite Docs",
     description:
@@ -62,7 +92,7 @@ const projectSeeds = [
     category: "developer-tools",
     featured: true,
     published: true,
-    order: 0,
+    order: 1,
     publishedAt: new Date("2026-06-05"),
   },
   {
@@ -84,8 +114,23 @@ const projectSeeds = [
     category: "developer-tools",
     featured: true,
     published: true,
-    order: 1,
+    order: 2,
     publishedAt: new Date("2026-03-19"),
+  },
+  {
+    title: "Dust Bunny",
+    description:
+      "A Katamari-style browser roguelike. Roll, absorb debris, and grow from a speck under the couch to a dust bunny big enough to swallow a garbage truck.",
+    longDescription: null,
+    image: "dust-bunny.webp",
+    tags: ["TypeScript", "Three.js", "Vite", "WebGL"],
+    url: "https://dustbunny.curiouslycory.com/",
+    githubUrl: "https://github.com/CuriouslyCory/dust-bunny",
+    category: "games",
+    featured: true,
+    published: true,
+    order: 3,
+    publishedAt: new Date("2026-10-21"),
   },
   {
     title: "Morse Bot",
@@ -107,7 +152,7 @@ const projectSeeds = [
     category: "audio-tools",
     featured: false,
     published: true,
-    order: 2,
+    order: 4,
     publishedAt: new Date("2026-03-27"),
   },
   {
@@ -131,23 +176,8 @@ const projectSeeds = [
     category: "ai-tools",
     featured: false,
     published: true,
-    order: 3,
+    order: 5,
     publishedAt: new Date("2026-03-27"),
-  },
-  {
-    title: "Dust Bunny",
-    description:
-      "A Katamari-style browser roguelike. Roll, absorb debris, and grow from a speck under the couch to a dust bunny big enough to swallow a garbage truck.",
-    longDescription: null,
-    image: "dust-bunny.webp",
-    tags: ["TypeScript", "Three.js", "Vite", "WebGL"],
-    url: "https://dustbunny.curiouslycory.com/",
-    githubUrl: "https://github.com/CuriouslyCory/dust-bunny",
-    category: "games",
-    featured: false,
-    published: true,
-    order: 12,
-    publishedAt: new Date("2026-10-21"),
   },
 ];
 
