@@ -3,8 +3,6 @@ import { ImageResponse } from "next/og";
 import React from "react";
 import { highlight } from "sugar-high";
 
-export const runtime = "edge";
-
 // export async function GET(req: NextRequest) {
 export async function GET() {
   // const { searchParams } = new URL(req.url);
